@@ -1,10 +1,10 @@
 # umbrel-larapaper
 
-Single-app [Umbrel](https://umbrel.com) community app store for **LaraPaper** — Self-hosted TRMNL BYOS server for e-ink dashboards (Kindle wall dashboard).
+Single-app [Umbrel](https://umbrel.com) community app store for **LaraPaper** —
+a self-hosted TRMNL BYOS server for e-ink dashboard devices. Packages [LaraPaper](https://github.com/usetrmnl/larapaper).
 
 The store id equals the app id (`larapaper`), so the app installs with a clean,
-unprefixed id. One repo per app; siblings live in `arquiguru/umbrel-larapaper`,
-`arquiguru/umbrel-babyoke`, and `arquiguru/umbrel-babyglyph`.
+unprefixed id.
 
 ## Install
 
