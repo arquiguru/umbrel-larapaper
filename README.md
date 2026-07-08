@@ -15,3 +15,5 @@ https://github.com/arquiguru/umbrel-larapaper
 ```
 
 Then install **LaraPaper** from the store.
+
+Not affiliated with or endorsed by the TRMNL / usetrmnl project.
